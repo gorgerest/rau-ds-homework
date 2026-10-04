@@ -16,7 +16,11 @@ void workWithEmptyVector() {
     std::cout << "\n";
 }
 
-int main() {
+void test() {
     workWithEmptyVector();
+}
+
+int main() {
+    test();
     return 0;
 }

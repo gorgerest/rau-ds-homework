@@ -14,15 +14,25 @@ std::vector<T> filterVector (const std::vector<T>& vec, bool (*filter)(T smth)) 
 }
 
 bool isEven(int x) { return x % 2 != 0; }
+bool isDevidedBy3(int x) { return x % 3 != 0; }
 
-int main() {
-
-    std::vector<int> vec = {1, 2, 3, 4, 5, 6};
-    std::vector<int> filtered = filterVector(vec, isEven);
-    // filtered содержит: {2, 4, 6}
+void tests() {
+    std::vector<int> vec1 = {1, 2, 3, 4, 5, 6};
+    std::vector<int> filtered = filterVector(vec1, isEven);
     for (const auto &x : filtered) {
         std::cout << x << " ";
     }
-    std::cout << std::endl;
+    std::cout << std::endl;   
+
+    std::vector<int> vec2 = {1, 2, 3, 4, 5, 6};
+    filtered = filterVector(vec2, isDevidedBy3);
+    for (const auto &x : filtered) {
+        std::cout << x << " ";
+    }
+    std::cout << std::endl;   
+}
+
+int main() {
+    tests();
     return 0;
 }

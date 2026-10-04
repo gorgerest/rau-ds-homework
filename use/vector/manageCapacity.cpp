@@ -1,6 +1,6 @@
 #include <iostream>
 #include <vector>
-#define SMTH 300
+#define SMTH 500
 
 
 void manageCapacity(std::vector<int> &vec) {
@@ -16,9 +16,12 @@ void manageCapacity(std::vector<int> &vec) {
     std::cout << "Capacity: " << vec.capacity() << "\n\n";
 }
 
-int main() {
+void test() {
     std::vector<int> vec;
     manageCapacity(vec);
-    
+}
+
+int main() {
+    test();
     return 0;
 }

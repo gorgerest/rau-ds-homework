@@ -38,16 +38,40 @@ std::vector<int> mergeSortedVectors(std::vector<int> &v1, std::vector<int> &v2) 
     return v;
 }
 
-int main() {
+void tests() {
     std::vector<int> vec1 = {1, 3, 5, 7};
     std::vector<int> vec2 = {2, 4, 6, 8, 9};
-
     std::vector<int> merged = mergeSortedVectors(vec1, vec2);
-
     for (const int &x : merged) {
         std::cout << x << ' ';
     }
     std::cout << '\n';
 
+
+    std::vector<int> vec3 = {1,2,3};
+    std::vector<int> vec4 = {4,5,6};
+    std::vector<int> merged1 = mergeSortedVectors(vec4, vec3);
+    for (const int &x : merged1) {
+        std::cout << x << ' ';
+    }
+    std::cout << '\n';
+
+    std::vector<int> vec5;
+    std::vector<int> vec6 = {4,5,6};
+    std::vector<int> merged2 = mergeSortedVectors(vec5, vec6); 
+    for (const int &x : merged2) {
+        std::cout << x << ' ';
+    }
+    std::cout << '\n';
+
+    std::vector<int> merged3 = mergeSortedVectors(vec1, vec1); 
+    for (const int &x : merged3) {
+        std::cout << x << ' ';
+    }
+    std::cout << '\n';
+}
+
+int main() {
+    tests();
     return 0;
 }

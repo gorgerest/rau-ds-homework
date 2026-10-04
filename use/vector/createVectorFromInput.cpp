@@ -17,7 +17,11 @@ void createVectorFromInput() {
     std::cout << "\n";
 }
 
-int main() {
+void test() {
     createVectorFromInput();
+}
+
+int main() {
+    test();
     return 0;    
 }
